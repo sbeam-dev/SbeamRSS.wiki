@@ -1,3 +1,5 @@
 Welcome to the SbeamRSS wiki!
 
-We are planning to migrate docs to this wiki.
++ [Quick start](https://github.com/sbeam-dev/SbeamRSS/wiki/Quick-start)
+
++ [Troubleshooting](https://github.com/sbeam-dev/SbeamRSS/wiki/Troubleshooting)
